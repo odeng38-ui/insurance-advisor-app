@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#e0e3e5",
+              "primary-container": "#0f2040",
+              "surface-container": "#ebeef0",
+              "primary-fixed-dim": "#b7c6ef",
+              "surface-variant": "#e0e3e5",
+              "on-surface": "#181c1e",
+              "on-primary": "#ffffff",
+              "secondary": "#545f72",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-fixed-variant": "#574500",
+              "on-tertiary-container": "#4f3e00",
+              "on-primary-fixed": "#091b3a",
+              "on-secondary-fixed-variant": "#3c475a",
+              "surface-tint": "#4f5e81",
+              "primary-fixed": "#d8e2ff",
+              "primary": "#000920",
+              "tertiary-fixed-dim": "#e9c349",
+              "outline-variant": "#c5c6cf",
+              "surface-container-high": "#e5e9eb",
+              "on-secondary-container": "#586377",
+              "on-primary-container": "#7988ae",
+              "secondary-container": "#d5e0f7",
+              "tertiary-container": "#cca730",
+              "surface-dim": "#d7dadc",
+              "error-container": "#ffdad6",
+              "inverse-on-surface": "#eef1f3",
+              "on-surface-variant": "#44474e",
+              "inverse-surface": "#2d3133",
+              "on-background": "#181c1e",
+              "on-primary-fixed-variant": "#374668",
+              "on-error": "#ffffff",
+              "secondary-fixed-dim": "#bcc7dd",
+              "inverse-primary": "#b7c6ef",
+              "tertiary": "#735c00",
+              "on-tertiary": "#ffffff",
+              "on-error-container": "#93000a",
+              "secondary-fixed": "#d8e3fa",
+              "background": "#f7fafc",
+              "error": "#ba1a1a",
+              "surface-container-low": "#f1f4f6",
+              "surface": "#f7fafc",
+              "surface-bright": "#f7fafc",
+              "on-secondary-fixed": "#111c2c",
+              "on-tertiary-fixed": "#241a00",
+              "outline": "#75777f",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed": "#ffe088"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-gradient-primary {
+            background: linear-gradient(135deg, #000920 0%, #0f2040 100%);
+        }
+        .radar-chart {
+            clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);
+        }
+    </style>
+<style>
+        body {
+          min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-900 dark:text-slate-50">menu</span>
+<h1 class="font-manrope font-extrabold tracking-tighter text-xl text-slate-900 dark:text-slate-50">Atelier Insurance</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center overflow-hidden border border-outline-variant/20">
+<img alt="Consultant Profile" class="w-full h-full object-cover" data-alt="professional portrait of a confident male executive in a tailored dark suit with a neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOWDRtGPmh0xk0Y8VI_jOajXVl8xua2o2GfGnqntbADVRtvTgd6oDcinx6eDOJ3d0yfkaBVGQj9w8ZZvLW41J70wj6BmuWhpNnKJaOau_7Lc_jHbKpRBDHsfDU5cA8Denl0_lxSEqjTZu8kK2LhehK5kbR674JkF0d6ROPfMca7fFiAUCHRJK635YSEU7hBoAE6TGmPO-EcQPK4LGVFwGPYMh9GksWZy8PxNUohMXUGMQXqNWN2GLcJa9VINwi4ZS4C-f2UKxxXw"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-5xl mx-auto space-y-10">
+<!-- Hero Section -->
+<section class="space-y-2">
+<p class="text-tertiary font-semibold tracking-widest text-[10px] uppercase">Tailored Executive Solutions</p>
+<h2 class="text-4xl font-headline font-extrabold tracking-tight text-primary">Tax-Efficient Wealth Transfer</h2>
+<p class="text-secondary max-w-2xl leading-relaxed">It’s not about how much you earn, but how much you keep. Convert corporate tax risks into personal liquidity with our 'CEO Exit Strategy'.</p>
+</section>
+<!-- Bento Grid for Strategies -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Strategy During Employment -->
+<div class="md:col-span-7 bg-surface-container-lowest rounded-xl p-8 shadow-sm transition-transform hover:scale-[1.01] duration-300">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 rounded-lg bg-primary-container flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-3xl">account_balance</span>
+</div>
+<h3 class="text-2xl font-headline font-bold text-primary">Pre-Retirement Strategy</h3>
+</div>
+<ul class="space-y-6">
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-tertiary-container mt-1">payments</span>
+<div>
+<p class="font-bold text-primary mb-1">Corporate Tax Optimization</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">Optimize executive retirement multiples through articles of incorporation amendment and personal asset conversion.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-tertiary-container mt-1">security</span>
+<div>
+<p class="font-bold text-primary mb-1">Keyman Risk Mitigation</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">Secure emergency management funds and inheritance tax resources through corporate-owned life insurance.</p>
+</div>
+</li>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-tertiary-container mt-1">hub</span>
+<div>
+<p class="font-bold text-primary mb-1">Governance Structural Design</p>
+<p class="text-on-surface-variant text-sm leading-relaxed">Design wealth transfer structures for the next generation while managing stock valuation for business succession.</p>
+</div>
+</li>
+</ul>
+</div>
+<!-- Coverage Balance Wheel / Data Point Section -->
+<div class="md:col-span-5 bg-surface-container-low rounded-xl p-8 flex flex-col items-center justify-center text-center">
+<h4 class="text-primary font-headline font-bold mb-4 uppercase tracking-tighter text-sm">Critical Risk Exposure</h4>
+<div class="mb-6">
+<span class="text-6xl font-headline font-extrabold text-error">50%</span>
+<p class="text-secondary text-sm font-medium mt-2 px-4 leading-tight">Inheritance tax can strip away up to 50% of your business value. Plan your 'Safe Passage' now.</p>
+</div>
+<div class="relative w-32 h-32 mb-6">
+<div class="absolute inset-0 rounded-full border-4 border-white shadow-inner"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-full h-[1px] bg-outline-variant/30 rotate-0"></div>
+<div class="w-full h-[1px] bg-outline-variant/30 rotate-72"></div>
+<div class="w-full h-[1px] bg-outline-variant/30 rotate-144"></div>
+<div class="w-full h-[1px] bg-outline-variant/30 rotate-216"></div>
+<div class="w-full h-[1px] bg-outline-variant/30 rotate-288"></div>
+</div>
+<div class="absolute inset-4 bg-tertiary-container radar-chart opacity-80 border-2 border-tertiary flex items-center justify-center">
+</div>
+</div>
+<div class="flex gap-4 text-[10px] font-bold uppercase tracking-widest text-secondary">
+<div class="flex items-center gap-1.5">
+<div class="w-2 h-2 rounded-full bg-tertiary-container"></div>
+<span>Current Gap</span>
+</div>
+</div>
+</div>
+<!-- Strategy After Retirement -->
+<div class="md:col-span-12 bg-surface-container-lowest rounded-xl p-8 shadow-sm transition-transform hover:scale-[1.005] duration-300">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 rounded-lg bg-secondary flex items-center justify-center text-on-secondary">
+<span class="material-symbols-outlined text-3xl">apartment</span>
+</div>
+<h3 class="text-2xl font-headline font-bold text-primary">Post-Retirement Vision</h3>
+</div>
+<div class="grid md:grid-cols-2 gap-10">
+<div class="space-y-6">
+<div class="p-5 bg-surface-container rounded-lg">
+<h5 class="text-tertiary font-bold mb-2 flex items-center gap-2 uppercase tracking-wide text-xs">
+<span class="material-symbols-outlined text-sm">real_estate_agent</span>
+                            Real Estate Liquidation
+                        </h5>
+<p class="text-sm text-on-surface-variant">Reconfigure commercial real estate portfolios to create consistent cash flow and mitigate property tax burdens.</p>
+</div>
+<div class="p-5 bg-surface-container rounded-lg">
+<h5 class="text-tertiary font-bold mb-2 flex items-center gap-2 uppercase tracking-wide text-xs">
+<span class="material-symbols-outlined text-sm">clinical_notes</span>
+                            Premium Healthcare Concierge
+                        </h5>
+<p class="text-sm text-on-surface-variant">Access global medical networks for personalized check-ups and emergency evacuation services.</p>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-xl h-full min-h-[200px]">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="modern minimalist architect office with large windows overlooking a peaceful city skyline at dusk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCR2vB-6nPjKnsTdcvCS-1sJurvjZLALge-_8zDd6DqhmCixGLJLMPKK8MWgyOdwLyIP_FDdM2wGCp4sF5efD6Uv7MFzOpqs4WxwOdpNWN3NYzEhgvDdGYSxHMhILc09QofFIVhN5a5CgPc9pBTFdlQ5nlRu5NDB1QMuVDD6cTbWQTsVQ_r80ywy3OHOPDGhiwvAxzfDdQHqivv0Mr1NR35hw_wzO1nvz-WqgNtYpPpStyVhCn2SZMKVrxm1khqkW3hfUY7B8fEpA"/>
+<div class="absolute inset-0 bg-primary/40 backdrop-blur-sm flex items-center justify-center p-8">
+<p class="text-white text-lg font-headline font-medium text-center italic">"True retirement is not a destination, but the start of creating a new legacy."</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Main CTA Area -->
+<section class="mt-16 text-center space-y-8 pb-12">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 bg-tertiary-fixed text-on-tertiary-fixed rounded-full text-xs font-bold tracking-widest uppercase">
+            Exclusive Strategy
+        </div>
+<h3 class="text-3xl font-headline font-extrabold text-primary">Data Analyzes, Experts Solve.</h3>
+<p class="text-secondary max-w-xl mx-auto">A COT-level consultant doesn't just sell policies; we engineer financial fortresses. Get your 1:1 bespoke risk report today.</p>
+<button class="bg-gradient-primary text-on-primary px-10 py-5 rounded-xl font-bold text-lg shadow-xl shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all flex items-center gap-4 mx-auto">
+            Request a Strategic Consult
+            <span class="material-symbols-outlined">calendar_today</span>
+</button>
+<p class="text-outline text-xs">Strategic consults include a comprehensive asset valuation and tax risk report.</p>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl border-t border-slate-100/10 dark:border-slate-800/50 shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-6 py-2 transition-transform active:scale-90">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-semibold mt-1">Profile</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 px-6 py-2 transition-transform active:scale-90">
+<span class="material-symbols-outlined">insights</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-semibold mt-1">Risk Analysis</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-900 dark:text-yellow-500 bg-slate-50 dark:bg-slate-900 rounded-xl px-6 py-2 transition-transform active:scale-90">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-semibold mt-1">Solutions</span>
+</div>
+</nav>
+</body></html>

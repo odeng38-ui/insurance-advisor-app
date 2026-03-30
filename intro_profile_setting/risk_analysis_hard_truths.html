@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Analytical Risk Exposure | Atelier Insurance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-highest": "#e0e3e5",
+              "primary-container": "#0f2040",
+              "surface-container": "#ebeef0",
+              "primary-fixed-dim": "#b7c6ef",
+              "surface-variant": "#e0e3e5",
+              "on-surface": "#181c1e",
+              "on-primary": "#ffffff",
+              "secondary": "#545f72",
+              "surface-container-lowest": "#ffffff",
+              "on-tertiary-fixed-variant": "#574500",
+              "on-tertiary-container": "#4f3e00",
+              "on-primary-fixed": "#091b3a",
+              "on-secondary-fixed-variant": "#3c475a",
+              "surface-tint": "#4f5e81",
+              "primary-fixed": "#d8e2ff",
+              "primary": "#000920",
+              "tertiary-fixed-dim": "#e9c349",
+              "outline-variant": "#c5c6cf",
+              "surface-container-high": "#e5e9eb",
+              "on-secondary-container": "#586377",
+              "on-primary-container": "#7988ae",
+              "secondary-container": "#d5e0f7",
+              "tertiary-container": "#cca730",
+              "surface-dim": "#d7dadc",
+              "error-container": "#ffdad6",
+              "inverse-on-surface": "#eef1f3",
+              "on-surface-variant": "#44474e",
+              "inverse-surface": "#2d3133",
+              "on-background": "#181c1e",
+              "on-primary-fixed-variant": "#374668",
+              "on-error": "#ffffff",
+              "secondary-fixed-dim": "#bcc7dd",
+              "inverse-primary": "#b7c6ef",
+              "tertiary": "#735c00",
+              "on-tertiary": "#ffffff",
+              "on-error-container": "#93000a",
+              "secondary-fixed": "#d8e3fa",
+              "background": "#f7fafc",
+              "error": "#ba1a1a",
+              "surface-container-low": "#f1f4f6",
+              "surface": "#f7fafc",
+              "surface-bright": "#f7fafc",
+              "on-secondary-fixed": "#111c2c",
+              "on-tertiary-fixed": "#241a00",
+              "outline": "#75777f",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed": "#ffe088"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .risk-curve-path {
+        stroke-dasharray: 1000;
+        stroke-dashoffset: 0;
+      }
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-sm">
+<div class="flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="text-slate-900 dark:text-slate-50 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors p-2 rounded-xl">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-xl font-extrabold tracking-tighter text-slate-900 dark:text-slate-50 font-headline">Atelier Insurance</h1>
+</div>
+<div class="h-10 w-10 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="Consultant Profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYQwS3fx6EF7oMwGYedTrbwVCbHGfz3bbmSKUdql_opx5DOMFy_MiTHNXKXOvsBm8fsMbEJLzOBAXUGWYGqIjcrxwlpCJGbwLN3BLd37vlGwiq4iEapJboyMuc6rNERjrg0bp1QlgaL5pU8updZ08kjvbOygcOZ5DIjOgioMkSoUqWNItKw_1vn4AXXD3tqNkCm0TWQztSECbD2BVmm10iK2ynVn9p5rnI2P3a23IzDp5ERRTtzdV7FOqUS8IId0Vv14kc5hX7xw"/>
+</div>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-7xl mx-auto">
+<!-- Header Section -->
+<section class="mb-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<span class="text-tertiary font-bold tracking-widest uppercase text-xs mb-2 block">Analytical Insight</span>
+<h2 class="text-4xl md:text-5xl font-extrabold text-primary font-headline tracking-tight leading-none">
+                    Financial Survival <br/><span class="text-primary-container/60">Risk Modelling</span>
+</h2>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-outline-variant/15 max-w-sm">
+<p class="text-sm text-secondary leading-relaxed">
+                    Visualizing critical exposure points for <span class="font-bold text-on-surface">Client ID: #40-FAM</span> over a 30-year horizon.
+                </p>
+</div>
+</div>
+</section>
+<!-- Hard Truth Statistics Banners -->
+<section class="mb-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Critical Illness Banner -->
+<div class="bg-white border-l-4 border-error p-6 rounded-xl shadow-sm">
+<div class="flex items-start gap-4">
+<div class="text-error font-headline font-extrabold text-5xl leading-none">33%</div>
+<div>
+<h4 class="text-xs font-bold text-secondary uppercase tracking-widest mb-1">Critical Illness Reality</h4>
+<p class="text-sm text-on-surface leading-relaxed font-medium">
+                        of Koreans will face cancer. The real killer isn't the disease; it's the cost of modern <span class="text-error font-bold">targeted therapy.</span>
+</p>
+</div>
+</div>
+</div>
+<!-- Longevity Risk Banner -->
+<div class="bg-white border-l-4 border-primary p-6 rounded-xl shadow-sm">
+<div class="flex items-start gap-4">
+<div class="text-primary font-headline font-extrabold text-5xl leading-none">50%</div>
+<div>
+<h4 class="text-xs font-bold text-secondary uppercase tracking-widest mb-1">Longevity Risk</h4>
+<p class="text-sm text-on-surface leading-relaxed font-medium">
+                        of your lifetime medical bills occur after age 65. Is your retirement fund a <span class="text-primary font-bold">'Health Fund' or a 'Life Fund'?</span>
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Visualization Canvas -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- The Graph -->
+<div class="lg:col-span-8 bg-surface-container-lowest rounded-xl p-8 shadow-sm relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-8 opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-9xl">insights</span>
+</div>
+<div class="flex items-center justify-between mb-10">
+<h3 class="font-headline font-bold text-lg text-primary">Projected Risk Exposure</h3>
+<div class="flex gap-4">
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-primary"></span>
+<span class="text-xs font-semibold text-secondary uppercase tracking-tighter">Financial Liability</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-3 h-3 rounded-full bg-error"></span>
+<span class="text-xs font-semibold text-secondary uppercase tracking-tighter">Critical Threshold</span>
+</div>
+</div>
+</div>
+<div class="relative h-80 w-full mt-4">
+<svg class="w-full h-full overflow-visible" viewbox="0 0 800 300">
+<line class="text-surface-container-highest" stroke="currentColor" stroke-width="1" x1="0" x2="800" y1="280" y2="280"></line>
+<line class="text-surface-container-highest" stroke="currentColor" stroke-dasharray="4" stroke-width="1" x1="0" x2="800" y1="200" y2="200"></line>
+<line class="text-surface-container-highest" stroke="currentColor" stroke-dasharray="4" stroke-width="1" x1="0" x2="800" y1="120" y2="120"></line>
+<line class="text-surface-container-highest" stroke="currentColor" stroke-dasharray="4" stroke-width="1" x1="0" x2="800" y1="40" y2="40"></line>
+<path class="risk-curve-path" d="M0,280 C100,260 200,220 300,180 S450,140 550,80 S700,40 800,20" fill="none" stroke="#000920" stroke-linecap="round" stroke-width="4"></path>
+<path d="M0,280 C100,260 200,220 300,180 S450,140 550,80 S700,40 800,20 V280 H0 Z" fill="url(#gradient-area)" opacity="0.1"></path>
+<g class="cursor-pointer">
+<circle cx="200" cy="220" fill="#000920" r="6"></circle>
+<circle class="animate-pulse" cx="200" cy="220" fill="#000920" opacity="0.2" r="12"></circle>
+<foreignobject height="40" width="100" x="160" y="240">
+<div class="text-[10px] font-bold text-center leading-tight uppercase tracking-widest text-secondary">Age 45</div>
+</foreignobject>
+</g>
+<g class="cursor-pointer">
+<circle cx="480" cy="115" fill="#ba1a1a" r="8"></circle>
+<text class="text-xs font-bold fill-error font-headline" x="495" y="110">CRITICAL ILLNESS RISK</text>
+<foreignobject height="40" width="100" x="440" y="135">
+<div class="text-[10px] font-bold text-center leading-tight uppercase tracking-widest text-secondary">Age 55</div>
+</foreignobject>
+</g>
+<g class="cursor-pointer">
+<circle cx="700" cy="40" fill="#735c00" r="6"></circle>
+<text class="text-xs font-bold fill-tertiary font-headline" x="610" y="25">RETIREMENT GAP PEAK</text>
+<foreignobject height="40" width="100" x="660" y="60">
+<div class="text-[10px] font-bold text-center leading-tight uppercase tracking-widest text-secondary">Age 65</div>
+</foreignobject>
+</g>
+<defs>
+<lineargradient id="gradient-area" x1="0" x2="0" y1="0" y2="1">
+<stop offset="0%" stop-color="#000920"></stop>
+<stop offset="100%" stop-color="transparent"></stop>
+</lineargradient>
+</defs>
+</svg>
+<div class="absolute bottom-[-24px] w-full flex justify-between px-2 text-[10px] font-bold text-secondary uppercase tracking-widest">
+<span>Current (40)</span>
+<span>Mid-Career (50)</span>
+<span>Pre-Retirement (60)</span>
+<span>Retirement (70+)</span>
+</div>
+</div>
+</div>
+<!-- Bento Sidebar -->
+<div class="lg:col-span-4 flex flex-col gap-6">
+<div class="bg-primary p-8 rounded-xl text-white relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary-container rounded-full -mr-16 -mt-16 opacity-50"></div>
+<h4 class="font-headline font-bold text-xl mb-4 relative z-10">Analysis Summary</h4>
+<p class="text-on-primary-container text-sm leading-relaxed mb-6 relative z-10">
+                    The intersection of Critical Illness costs and Longevity Risk creates a "perfect storm" for retirement assets. Without targeted protection, your primary fund could be depleted by health-related liabilities.
+                </p>
+<div class="flex items-center gap-3 relative z-10">
+<div class="bg-tertiary px-3 py-1 rounded-md">
+<span class="text-[10px] font-bold text-on-tertiary uppercase tracking-wider italic font-headline">High Priority</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-5 rounded-xl border border-outline-variant/10">
+<span class="material-symbols-outlined text-tertiary mb-2">medical_services</span>
+<div class="text-xs font-bold text-secondary uppercase tracking-tighter mb-1">Health Impact</div>
+<div class="text-2xl font-extrabold text-primary font-headline">1.4x</div>
+</div>
+<div class="bg-surface-container-low p-5 rounded-xl border border-outline-variant/10">
+<span class="material-symbols-outlined text-primary mb-2">savings</span>
+<div class="text-xs font-bold text-secondary uppercase tracking-tighter mb-1">Asset Decay</div>
+<div class="text-2xl font-extrabold text-primary font-headline">22%</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Insight Cards Row -->
+<section class="mt-12">
+<h3 class="font-headline font-bold text-2xl text-primary mb-8">Strategic Revelations</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-white p-8 rounded-xl border border-outline-variant/15 flex flex-col gap-4 hover:border-primary/20 transition-all duration-300">
+<div class="w-12 h-12 bg-surface-container rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">shield</span>
+</div>
+<h5 class="font-headline font-bold text-lg text-primary">Targeted Therapy Buffer</h5>
+<p class="text-sm text-secondary leading-relaxed">
+                    Modern cancer treatments require liquidity beyond basic insurance covers. Analysis suggests a 45M KRW liquidity gap.
+                </p>
+<button class="mt-auto text-tertiary font-bold text-xs uppercase tracking-widest flex items-center gap-2">
+                    View Solution <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<div class="bg-white p-8 rounded-xl border border-outline-variant/15 flex flex-col gap-4 hover:border-primary/20 transition-all duration-300">
+<div class="w-12 h-12 bg-surface-container rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+</div>
+<h5 class="font-headline font-bold text-lg text-primary">Health Fund Partition</h5>
+<p class="text-sm text-secondary leading-relaxed">
+                    Ringfencing 50% of retirement assets specifically for post-65 healthcare prevents "life fund" exhaustion.
+                </p>
+<button class="mt-auto text-tertiary font-bold text-xs uppercase tracking-widest flex items-center gap-2">
+                    Adjust Modeling <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+<div class="bg-white p-8 rounded-xl border border-outline-variant/15 flex flex-col gap-4 hover:border-primary/20 transition-all duration-300">
+<div class="w-12 h-12 bg-surface-container rounded-lg flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">family_restroom</span>
+</div>
+<h5 class="font-headline font-bold text-lg text-primary">Education Liability</h5>
+<p class="text-sm text-secondary leading-relaxed">
+                    High-risk point identified at year 12 (Client age 52) coinciding with secondary education peak expenses.
+                </p>
+<button class="mt-auto text-tertiary font-bold text-xs uppercase tracking-widest flex items-center gap-2">
+                    Simulation Tool <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Dynamic Content Section -->
+<section class="mt-12 p-8 rounded-xl bg-surface-container-low border border-outline-variant/10 relative overflow-hidden flex items-center gap-8">
+<div class="hidden md:block w-1/3">
+<img alt="Financial Planning" class="rounded-xl shadow-lg w-full h-48 object-cover grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYOQeW9gZ6FOgiTmb4c9HADioIBYx0nzkVbbt0iBqGOBW8TIUXmI-uPwwrSU4KxEF4etj5rDJLByTDBe_0SAExRxTwInAWUYhlwlzvnbzLHxCHZ9ixCnGv1Y0g6D6YLctrZjmiq6WT2H856YmFq9hj5U5LZTlkLZ5Z66ZjpOSvqVomJIzeNiG-dSifCb4UgdX1rq04Vqj5KNfUh4ZEWILVlz9ba_J9-dbxN67cTkKnyfeVbCW4ZO5sOJaEvRPMYiyDi11ucrKcwA"/>
+</div>
+<div class="flex-1">
+<h4 class="font-headline font-extrabold text-2xl text-primary mb-2">The Sovereign Perspective</h4>
+<p class="text-secondary text-sm leading-relaxed max-w-2xl">
+                Our analytical modeling exposes the "Hard Truths" of modern longevity. Standard calculators ignore the back-heavy nature of medical costs and the premium price of modern targeted therapies.
+            </p>
+<div class="mt-6 flex gap-4">
+<button class="bg-primary text-white px-6 py-3 rounded-md font-bold text-sm tracking-tight hover:scale-95 transition-transform duration-200">
+                    Download Full Analysis
+                </button>
+<button class="bg-surface-container-high text-primary px-6 py-3 rounded-md font-bold text-sm tracking-tight hover:bg-surface-container-highest transition-colors">
+                    Consult Advisor
+                </button>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl shadow-[0_-4px_20px_rgba(0,0,0,0.05)] border-t border-slate-100/10">
+<a class="flex flex-col items-center justify-center text-slate-400 px-6 py-2 hover:text-slate-700 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined">account_circle</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-semibold mt-1">Profile</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-900 bg-slate-50 rounded-xl px-6 py-2 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">insights</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-semibold mt-1">Risk Analysis</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-400 px-6 py-2 hover:text-slate-700 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined">verified_user</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-semibold mt-1">Solutions</span>
+</a>
+</nav>
+</body></html>
